@@ -1,6 +1,6 @@
 /* base.css — Shared by every page: reset, variables, sidebar, hamburger, overlay, animations */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-:root { --bg: #0B240F; --bg-deep: #071608; --bone: rgba(255,255,255,0.22); --text-primary: #ffffff; --text-secondary: rgba(255,255,255,0.85); --text-muted: rgba(255,255,255,0.55); --accent: #a8e6c3; --accent-light: #d4f5e4; --btn-bg: #ffffff; --btn-text: #0B240F; --sidebar-w: 240px; }
+:root { color-scheme: dark; --bg: #0B240F; --bg-deep: #071608; --bone: rgba(255,255,255,0.22); --text-primary: #ffffff; --text-secondary: rgba(255,255,255,0.85); --text-muted: rgba(255,255,255,0.55); --accent: #a8e6c3; --accent-light: #d4f5e4; --btn-bg: #ffffff; --btn-text: #0B240F; --sidebar-w: 240px; }
 html { scroll-behavior: smooth; }
 body { background-color: var(--bg); color: var(--text-primary); font-family: 'Lato', sans-serif; font-weight: 300; min-height: 100vh; overflow-x: hidden; }
 body::before { content: ''; position: fixed; inset: 0; background-image: radial-gradient(ellipse 80% 60% at 15% 10%, rgba(0,0,0,0.15) 0%, transparent 60%), radial-gradient(ellipse 60% 70% at 85% 85%, rgba(0,0,0,0.12) 0%, transparent 60%); pointer-events: none; z-index: 0; }
