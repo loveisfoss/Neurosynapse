@@ -59,42 +59,36 @@ jsonld: |
   
 <div class="gallery-grid">
 
-<div class="gallery-item" onclick="openLightbox(this)">
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
 <img src="../assets/images/thumbs/anamoni.webp" data-full="../assets/images/original/anamoni.webp" width="800" height="600" alt="Χώρος αναμονής - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη" fetchpriority="high">
-</div>
+</button>
 
-<div class="gallery-item" onclick="openLightbox(this)">
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
 <img src="../assets/images/thumbs/anamoni2.webp" data-full="../assets/images/original/anamoni2.webp" width="800" height="600" alt="Χώρος αναμονής - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
-</div>  
+</button>  
 
-<div class="gallery-item" onclick="openLightbox(this)">
-<img src="../assets/images/thumbs/grafeio.webp" data-full="../assets/images/original/grafeio.webp" width="800" height="600" alt="Γραφείο ιατρού - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
-</div>
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
+<img loading="lazy" src="../assets/images/thumbs/grafeio.webp" data-full="../assets/images/original/grafeio.webp" width="800" height="600" alt="Γραφείο ιατρού - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
+</button>
 
-<div class="gallery-item" onclick="openLightbox(this)">
-<img src="../assets/images/thumbs/eksetastirio.webp" data-full="../assets/images/original/eksetastirio.webp" width="800" height="600" alt="Εξεταστήριο - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
-</div>
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
+<img loading="lazy" src="../assets/images/thumbs/eksetastirio.webp" data-full="../assets/images/original/eksetastirio.webp" width="800" height="600" alt="Εξεταστήριο - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
+</button>
 
-<div class="gallery-item" onclick="openLightbox(this)">
-<img src="../assets/images/thumbs/ergaleia.webp" data-full="../assets/images/original/ergaleia.webp" width="800" height="600" alt="Νευρολογικά εργαλεία - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
-</div>
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
+<img loading="lazy" src="../assets/images/thumbs/ergaleia.webp" data-full="../assets/images/original/ergaleia.webp" width="800" height="600" alt="Νευρολογικά εργαλεία - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
+</button>
 
-<div class="gallery-item" onclick="openLightbox(this)">
-<img src="../assets/images/thumbs/ktirio.webp" data-full="../assets/images/original/ktirio.webp" width="800" height="558" alt="Εξωτερικό κτιρίου ιατρείου - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
-</div>
-
-</div>
+<button type="button" class="gallery-item" onclick="openLightbox(this)">
+<img loading="lazy" src="../assets/images/thumbs/ktirio.webp" data-full="../assets/images/original/ktirio.webp" width="800" height="558" alt="Εξωτερικό κτιρίου ιατρείου - Κωνσταντίνος Πολυχρονίδης - Νευρολόγος Κατερίνη">
+</button>
 
 </div>
-</div>
-    
-  </div>
-
 </div>
 </main>
 
 <!-- Lightbox -->
 <div class="lightbox" id="lightbox" onclick="closeLightbox()">
-  <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+  <button type="button" class="lightbox-close" aria-label="Κλείσιμο" onclick="closeLightbox()">&times;</button>
   <img id="lightbox-img" src="" alt="" />
 </div>

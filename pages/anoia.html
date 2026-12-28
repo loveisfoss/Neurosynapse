@@ -14,12 +14,14 @@ jsonld: |
     "url": "https://neurosynapse.gr/pages/anoia.html",
     "inLanguage": "el",
 
-    "about": {
-      "@id": "https://neurosynapse.gr/#dementia"
-    },
+    "about": {"@type": "MedicalCondition", "@id": "https://neurosynapse.gr/#dementia", "name": "Άνοια", "alternateName": ["Dementia", "Alzheimer", "Νόσος Alzheimer", "Νόσος Αλτσχάιμερ", "Άνοια Αλτσχάιμερ"], "code": {"@type": "MedicalCode", "code": "F03", "codingSystem": "ICD-10"}},
 
     "author": {
-      "@id": "https://neurosynapse.gr/#physician"
+      "@type": "Person",
+      "@id": "https://neurosynapse.gr/#physician",
+      "name": "Κωνσταντίνος Πολυχρονίδης",
+      "jobTitle": "Νευρολόγος",
+      "url": "https://neurosynapse.gr/pages/biografiko.html"
     },
 
     "publisher": {
@@ -64,6 +66,7 @@ jsonld: |
     <h2>Άλλες μορφές άνοιας</h2>
     <p>Εκτός από τη νόσο Alzheimer, υπάρχουν η <strong>αγγειακή άνοια</strong> (πχ. μετά από εγκεφαλικό επεισόδιο), η <strong>άνοια με σωμάτια Lewy</strong> και η <strong>μετωποκροταφική άνοια</strong>, κάθε μία με διαφορετικά χαρακτηριστικά.</p>
     <h2>Διάγνωση και θεραπεία</h2>
-    <p>Η αξιολόγηση συνήθως περιλαμβάνει λεπτομερές ιστορικό, νευρολογική εξέταση, νευροψυχολογικά τεστ και MRI εγκεφάλου. Η έγκαιρη διάγνωση επιτρέπει καλύτερο σχεδιασμό θεραπείας και φροντίδας.</p></div>
+    <p>Η αξιολόγηση συνήθως περιλαμβάνει λεπτομερές ιστορικό, νευρολογική εξέταση, νευροψυχολογικά τεστ και MRI εγκεφάλου. Η έγκαιρη διάγνωση επιτρέπει καλύτερο σχεδιασμό θεραπείας και φροντίδας.</p>
+  </div>
 </div>
 </main>

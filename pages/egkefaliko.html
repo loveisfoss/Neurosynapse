@@ -14,12 +14,14 @@ jsonld: |
     "url": "https://neurosynapse.gr/pages/egkefaliko.html",
     "inLanguage": "el",
 
-    "about": {
-      "@id": "https://neurosynapse.gr/#stroke"
-    },
+    "about": {"@type": "MedicalCondition", "@id": "https://neurosynapse.gr/#stroke", "name": "Εγκεφαλικό επεισόδιο", "alternateName": ["Εγκεφαλικό", "Ισχαιμικό εγκεφαλικό", "Αιμορραγικό εγκεφαλικό", "Stroke", "Ischemic stroke", "Hemorrhagic stroke"], "code": {"@type": "MedicalCode", "code": "I64", "codingSystem": "ICD-10"}},
 
     "author": {
-      "@id": "https://neurosynapse.gr/#physician"
+      "@type": "Person",
+      "@id": "https://neurosynapse.gr/#physician",
+      "name": "Κωνσταντίνος Πολυχρονίδης",
+      "jobTitle": "Νευρολόγος",
+      "url": "https://neurosynapse.gr/pages/biografiko.html"
     },
 
     "publisher": {
@@ -103,6 +105,7 @@ jsonld: |
     <p>Αν τα συμπτώματα υποχώρησαν από μόνα τους (πιθανό ΠΙΕ), <strong>η επίσκεψη σε νευρολόγο παραμένει επείγουσα</strong> — ο κίνδυνος εγκεφαλικού στις επόμενες ώρες ή ημέρες είναι υψηλός και απαιτείται άμεση αξιολόγηση.</p>
     <p>Για προγραμματισμένο νευρολογικό έλεγχο — ιδίως αν έχετε παράγοντες κινδύνου ή ανησυχείτε για συμπτώματα που δεν χαρακτηρίζονται επείγοντα — μπορείτε να επικοινωνήσετε με το ιατρείο:</p>
     <p><a href="epikoinonia.html" style="color:var(--accent);text-decoration:none;font-weight:700;letter-spacing:0.05em;">→ Επικοινωνία με το ιατρείο</a></p>
+  
   </div>
 </div>
 </main>

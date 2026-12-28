@@ -15,12 +15,14 @@ jsonld: |
     "url": "https://neurosynapse.gr/pages/als.html",
     "inLanguage": "el",
 
-    "about": {
-      "@id": "https://neurosynapse.gr/#als"
-    },
+    "about": {"@type": "MedicalCondition", "@id": "https://neurosynapse.gr/#als", "name": "Νόσος του Κινητικού Νευρώνα", "alternateName": ["ALS", "Amyotrophic Lateral Sclerosis", "Motor Neuron Disease", "Νόσος Lou Gehrig"], "code": {"@type": "MedicalCode", "code": "G12.2", "codingSystem": "ICD-10"}},
 
     "author": {
-      "@id": "https://neurosynapse.gr/#physician"
+      "@type": "Person",
+      "@id": "https://neurosynapse.gr/#physician",
+      "name": "Κωνσταντίνος Πολυχρονίδης",
+      "jobTitle": "Νευρολόγος",
+      "url": "https://neurosynapse.gr/pages/biografiko.html"
     },
 
     "publisher": {
@@ -62,6 +64,7 @@ jsonld: |
       <li>Μυϊκές συσπάσεις (fasciculations)</li>
     </ul>
     <h2>Διάγνωση και αντιμετώπιση</h2>
-    <p>Η διάγνωση βασίζεται σε κλινική εξέταση και ηλεκτρομυογράφημα (ΗΜΓ). Η πολυδύναμη προσέγγιση — με νευρολόγο, φυσιοθεραπευτή, λογοθεραπευτή και διατροφολόγο — μπορεί να βελτιώσει σημαντικά την ποιότητα ζωής.</p></div>
+    <p>Η διάγνωση βασίζεται σε κλινική εξέταση και ηλεκτρομυογράφημα (ΗΜΓ). Η πολυδύναμη προσέγγιση — με νευρολόγο, φυσιοθεραπευτή, λογοθεραπευτή και διατροφολόγο — μπορεί να βελτιώσει σημαντικά την ποιότητα ζωής.</p>
+  </div>
 </div>
 </main>

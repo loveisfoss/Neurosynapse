@@ -37,24 +37,20 @@ jsonld: |
      },
 
       {
-        "@type": ["Person", "Physician"],
+        "@type": "Person",
         "@id": "https://neurosynapse.gr/#physician",
         "name": "Κωνσταντίνος Πολυχρονίδης",
         "description": "Νευρολόγος στην Κατερίνη. Απόφοιτος Ιατρικής Σχολής ΑΠΘ, ειδικευθείς στο North Älvsborg County Hospital, Trollhättan, Σουηδία.",
-        "url": "https://neurosynapse.gr/",
+        "url": "https://neurosynapse.gr/pages/biografiko.html",
+        "jobTitle": "Νευρολόγος",
         "image": "https://neurosynapse.gr/assets/images/preview.jpeg",
         "telephone": "+302351105725",
-        "priceRange": "€€",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "25ης Μαρτίου 12",
           "addressLocality": "Κατερίνη",
           "postalCode": "60132",
           "addressCountry": "GR"
-        },
-        "medicalSpecialty": {
-         "@type": "MedicalSpecialty",
-         "name": "Neurology"
         },
         "worksFor": {
           "@id": "https://neurosynapse.gr/#clinic"
@@ -71,7 +67,8 @@ jsonld: |
       },
 
       {
-        "@type": ["MedicalOrganization", "LocalBusiness"],
+        "@type": "Physician",
+        "medicalSpecialty": "https://schema.org/Neurologic",
         "@id": "https://neurosynapse.gr/#clinic",
         "name": "Νευρολογικό Ιατρείο Κωνσταντίνου Πολυχρονίδη",
         "url": "https://neurosynapse.gr/",
